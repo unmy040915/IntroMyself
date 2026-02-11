@@ -3,7 +3,7 @@
     box-sizing: border-box;
     padding: 0;
     margin: 0;
-    border: 1px solid cyan;
+    /* border: 1px solid cyan; */
 }
 a{
     color: inherit;
@@ -177,14 +177,13 @@ position: relative;
     background-size: cover;
 }
 .favorite .section-title{
-    color: #fff;
-    border-bottom: 3px solid #fff;
+        border-bottom:3px solid #FF861E ;
 }
 
 .favorite-content {
     width: 320px;
     padding: 40px;
-    background-color: rgba(255, 255, 255, 80%);
+    background-color: #EED6B4;
     border-radius: 16px;
 }
 
